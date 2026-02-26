@@ -1,0 +1,6 @@
+gradio==4.36.1
+google-generativeai
+pillow
+reportlab
+matplotlib
+pandas
